@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "48992958027",
+    "project_id": "shu-ddls",
+    "storage_bucket": "shu-ddls.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:48992958027:android:e5ef106694dcad2c9effce",
+        "android_client_info": {
+          "package_name": "com.example.cutiecam_v1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDlHz8Fth49-Fyk8w542S62ziCQdGYk7Pw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:48992958027:android:02e3164fc29ee2b89effce",
+        "android_client_info": {
+          "package_name": "com.shu.ddls"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDlHz8Fth49-Fyk8w542S62ziCQdGYk7Pw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
